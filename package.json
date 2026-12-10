@@ -23,7 +23,7 @@
   ],
   "devDependencies": {
     "@babel/preset-typescript": "8.1.5",
-    "@rollup/plugin-typescript": "12.3.1",
+    "@rollup/plugin-typescript": "12.4.0",
     "@types/cytoscape": "3.31.0",
     "cytoscape": "3.35.1",
     "rollup": "4.70.2",
